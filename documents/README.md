@@ -10,9 +10,15 @@ Start with the [presentation](Park-Smart-Scrum-Presentation.pptx). In PowerPoint
 | [Recording and submission guide](Park-Smart-Team-Completion-Guide.docx) | Speaking order, timing, demo steps and the Canvas handoff. |
 | [Rubric review](Park-Smart-Rubric-Readiness.txt) | Internal estimate, evidence and remaining grading risks. |
 
-### Recording order
+### Record one clip per person
 
-Johnathan opens, shows the backlog and Asana board, and explains the changes. Aaliyah explains the roles, the sprint plans and results, and the lessons learned. Anthony demonstrates the parking filters and the GitHub release. All three speak on the final slide. Follow the names on the individual slides for handoffs.
+| Order | Word script | Slides | Video filename |
+|---|---|---|---|
+| 1 | [Aaliyah Mcminns](01-Aaliyah-Recording-Script.docx) | 1–4 | 01-Aaliyah.mp4 |
+| 2 | [Johnathan Doralus](02-Johnathan-Recording-Script.docx) | 5–8 | 02-Johnathan.mp4 |
+| 3 | [Anthony F. Feliz](03-Anthony-Recording-Script.docx) | 9–14 | 03-Anthony.mp4 |
+
+Record your screen and microphone, check playback, then send the three MP4s for assembly in numerical order. The speaker notes in the presentation match the individual scripts.
 
 The demonstration uses sample parking data saved in the browser. In a fresh browser session, look for three available EV spaces at North Campus, two downtown, one accessible downtown space with a permit reminder, and twelve downtown spaces after clearing the filters.
 

@@ -1,5 +1,5 @@
 CIS4526 Park Smart | Recording package | December 2, 2026
-Working estimate: 166/200 before recording. Written and project evidence: 166/180. A presentation earning all 20 points would bring this estimate to 186/200. The instructor awards the grade.
+Working estimate: 169/200 before recording. Written and project evidence: 169/180. A presentation earning all 20 points would bring this estimate to 189/200. The instructor awards the grade.
 
 Canvas assignment 3982051, rubric pages 7–8
 
@@ -8,17 +8,17 @@ Product Vision, Goal & Scope — 10/10. Sections 5–10 define a measurable filt
 Scrum Framework, Roles & Events — 9/12. Sections 11–12 and the Daily Scrum workbook identify roles, timeboxes and activities. Dates for the three release sprints are recorded. Some individual updates are unavailable, and independent confirmation of the proposed Definition of Done is limited.
 Product Backlog & User Stories — 25/25. Sections 13–15 cover 25 stories with user value, point estimates, priority and acceptance criteria.
 Backlog Prioritization & Estimation — 12/12. Sections 14–16 explain MoSCoW, dependencies and Fibonacci estimates with project examples.
-Sprint Planning & Sprint Backlogs — 21/25. Sections 17–18 and SP1-PLAN through SP3-PLAN give goals, work items, owners, effort and planned increments. Sprint 1 has both a 15-point candidate set and an 8-point focus proposal. Individual capacity and what the team committed to at planning are less certain.
+Sprint Planning & Sprint Backlogs — 23/25. Sections 17–18 and SP1-PLAN through SP3-PLAN give goals, work items, owners, effort and planned increments. Anthony confirmed that the team committed to US-01–08 at 15 points in Sprint 1. Individual capacity was less well documented, and the later sprints ran in compressed timeboxes.
 Microsoft Project / Asana Scrum Plan — 22/25. Sections 18–20 and 28 show owners, effort, dependencies, milestones and the Timeline. The schedule concentrates testing on one developer late in the project. Several board records are reconciled after the work.
 Risk & Communication Management — 10/10. Sections 21–22 cover nine risks, triggers, owners, responses, contingencies, and the team communication plan.
 Sprint Reviews & Retrospectives — 10/12. Sections 23–24 and SP1-REVIEW through SP3-REVIEW identify results, feedback, improvements and owners. Some discussion details rely on retrospective team recollection.
 Change Management — 8/9. Section 25, CR-01, CR-02 and PR 1 document both delivered changes and their impact. The report identifies the requester. The strongest dated acceptance covers the US-08 feature as a whole.
 DevOps & CI/CD – GitHub Actions & GitHub Pages — 10/10. Section 31 links US-08, commit 6ec14b0, PR 1, successful Actions run 46809868707, and the deployed feature. The Product Owner accepted US-08 and US-25.
-Monitoring, Velocity & Burndown — 7/8. Sections 26–27 distinguish accepted points (2, 0, 3) from deferred scope (5). Sprint 3 goes from 24 to 19 to 16. The Sprint 1 chart uses the team's reported planning baseline.
+Monitoring, Velocity & Burndown — 8/8. Sections 26–27 distinguish accepted points (2, 0, 3) from deferred scope (5). Sprint 3 goes from 24 to 19 to 16. The Sprint 1 chart uses the team-confirmed 15-point commitment.
 Final Documentation Quality — 10/10. Report, workbook and presentation cover the required subjects, use consistent sprint results, and distinguish reconstructed information from recorded decisions.
 Final Presentation & Demonstration — 0/20 pending delivery. Fourteen slides, speaker notes, and a timed demo are ready. Credit depends on the actual delivery, including participation from all three speakers.
 
 Remaining work
-1. During the sound check, verify each person's own speaking points. If the full Sprint 1 commitment, individual requester, or review details cannot be recalled, use the qualified wording in the files.
-2. Record all three members, show the Asana board and user story, run the live parking-filter demo, and show the successful release.
+1. Each speaker checks their own script while recording. The scripts describe the two changes and their acceptance without claiming a separate stakeholder approval.
+2. Record the three individual clips, combine them, show the Asana board and user story, run the live parking-filter demo, and show the successful release.
 3. Watch the recording, check that all three voices and the demo are clear, upload the report, workbook and recording through Canvas, and save the submission confirmation. The team-confirmed deadline is December 2 at 11:59 p.m. Eastern.
