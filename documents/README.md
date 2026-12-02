@@ -10,6 +10,8 @@ Start with the [presentation](Park-Smart-Scrum-Presentation.pptx). In PowerPoint
 | [Recording and submission guide](Park-Smart-Team-Completion-Guide.docx) | Speaking order, timing, demo steps and the Canvas handoff. |
 | [Rubric review](Park-Smart-Rubric-Readiness.txt) | Internal estimate, evidence and remaining grading risks. |
 
+Kickoff was November 3. The approved planning windows are November 4–13, November 14–23, and November 24–December 2. By story assignment, the three groups delivered 2, 0 and 3 points. By acceptance date, the planning windows recorded 0, 0 and 5 points.
+
 ### Record one clip per person
 
 | Order | Word script | Slides | Video filename |
