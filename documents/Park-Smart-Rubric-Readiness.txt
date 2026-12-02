@@ -1,21 +1,21 @@
 CIS4526 Park Smart | Recording package | December 2, 2026
-Working estimate: 169/200 before recording. Written and project evidence: 169/180. A presentation earning all 20 points would bring this estimate to 189/200. The instructor awards the grade.
+Working estimate: 171/200 before recording. Written and project evidence: 171/180 (95%). Full presentation credit would bring this estimate to 191/200. The instructor awards the grade.
 
 Canvas assignment 3982051, rubric pages 7–8
 
 Project Charter & Project Definition — 12/12. Sections 2–8 identify the commuter problem, stakeholders, objectives, constraints and success criteria.
 Product Vision, Goal & Scope — 10/10. Sections 5–10 define a measurable filter feature and explain the limits of browser-local sample data.
-Scrum Framework, Roles & Events — 9/12. Sections 11–12 and the Daily Scrum workbook identify roles, timeboxes and activities. Dates for the three release sprints are recorded. Some individual updates are unavailable, and independent confirmation of the proposed Definition of Done is limited.
+Scrum Framework, Roles & Events — 10/12. Sections 11–12 and the five-tab workbook document the roles, planning calendar, and December review work, including Anthony’s final review. Aaliyah’s individual Sprint 3 update and team agreement on the proposed Definition of Done still lack confirmation.
 Product Backlog & User Stories — 25/25. Sections 13–15 cover 25 stories with user value, point estimates, priority and acceptance criteria.
 Backlog Prioritization & Estimation — 12/12. Sections 14–16 explain MoSCoW, dependencies and Fibonacci estimates with project examples.
-Sprint Planning & Sprint Backlogs — 23/25. Sections 17–18 and SP1-PLAN through SP3-PLAN give goals, work items, owners, effort and planned increments. Anthony confirmed that the team committed to US-01–08 at 15 points in Sprint 1. Johnathan supplied his expected availability for both review days. Individual capacity for the other members remains less well documented, and the dated testing and acceptance evidence is concentrated in the final planning window.
-Microsoft Project / Asana Scrum Plan — 22/25. Sections 18–20 and 28 show owners, effort, dependencies, milestones and the Timeline. The schedule concentrates testing on one developer late in the project. Several board records are reconciled after the work.
+Sprint Planning & Sprint Backlogs — 24/25. Sections 17–18 report three goals, 25 work items, estimates, predecessors and intended increments. Section 20 gives Johnathan’s estimated review availability. The other members’ available time is less well documented.
+Microsoft Project / Asana Scrum Plan — 23/25. Asana has three dated planning windows and linked work, owners and milestones. The screenshots in section 28 predate the calendar update and the three review tasks are still open. An updated Timeline capture and accurate review statuses would make the final plan easier to verify.
 Risk & Communication Management — 10/10. Sections 21–22 cover nine risks, triggers, owners, responses, contingencies, and the team communication plan.
 Sprint Reviews & Retrospectives — 10/12. Sections 23–24 and SP1-REVIEW through SP3-REVIEW identify results, feedback, improvements and owners. Some discussion details rely on retrospective team recollection.
-Change Management — 8/9. Section 25, CR-01, CR-02 and PR 1 document both delivered changes and their impact. Johnathan confirmed that he requested both changes, as relayed by Anthony. The strongest dated acceptance covers the US-08 feature as a whole.
+Change Management — 9/9. Section 25 explains both implemented filter changes, priority, affected story, sprint impact, reason, decision and outcome. Johnathan confirmed he requested both and that no further change arose at the December 1 confirmation.
 DevOps & CI/CD – GitHub Actions & GitHub Pages — 10/10. Section 31 links US-08, commit 6ec14b0, PR 1, successful Actions run 46809868707, and the deployed feature. The Product Owner accepted US-08 and US-25.
-Monitoring, Velocity & Burndown — 8/8. Sections 26–27 distinguish accepted points (2, 0, 3) from deferred scope (5). Sprint 3 goes from 24 to 19 to 16. The Sprint 1 chart uses the team-confirmed 15-point commitment.
-Final Documentation Quality — 10/10. Report, workbook and presentation cover the required subjects, use consistent sprint results, and distinguish reconstructed information from recorded decisions.
+Monitoring, Velocity & Burndown — 7/8. Sections 26–27 reconcile five accepted points and five deferred points. The charts show two December release-review snapshots. Dated progress observations across the November sprint windows are limited.
+Final Documentation Quality — 9/10. The report has the required cover and sections 2–31. The five-tab workbook and evidence are present. Slide 13 still labels 2/0/3 as velocity. Those are accepted points grouped by original scope. The calendar-window figures are 0/0/5. A caption can clarify this in the finished video.
 Final Presentation & Demonstration — 0/20 pending delivery. Fourteen slides, speaker notes, and a timed demo are ready. Credit depends on the actual delivery, including participation from all three speakers.
 
 Kickoff was November 3. The approved planning windows are November 4–13, November 14–23, and November 24–December 2. By story assignment, the three groups delivered 2, 0 and 3 points. By acceptance date, the planning windows recorded 0, 0 and 5 points.
