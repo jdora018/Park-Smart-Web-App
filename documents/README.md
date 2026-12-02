@@ -7,11 +7,12 @@ Our CIS4526 team worked on Park Smart from November 3 through December 1, 2026. 
 | [Scrum project report — draft](Park-Smart-Scrum-Report-Draft.docx) | Charter, 25 stories, proposed sprint plans, risks, change records, and delivery evidence. Actual sprint records and the burndown remain open. |
 | [Daily Scrum workbook — draft](Park-Smart-Daily-Scrum-Draft.xlsx) | Reconstructed group record, supporting sources, and space for recoverable check-ins. The course template still needs the team's entries. |
 | [Team completion guide](Park-Smart-Team-Completion-Guide.docx) | Remaining team decisions, presentation outline, and live demo steps. |
+| [Team presentation](Park-Smart-Team-Presentation.pptx) | Twelve editable slides with presenter notes, a timed parking demo, and speaking parts for all three members. |
 | [Rubric readiness checklist](Park-Smart-Rubric-Readiness.txt) | December 2 team self-assessment, evidence for each criterion, and questions still open. |
 
 ### Where to pick up
 
-First, agree on a time for all three members to record the presentation. Use the speaking outline in the completion guide.
+First, open the team presentation in PowerPoint and review your speaker notes. Confirm any recoverable sprint details together before the recording.
 
 - **Aaliyah** — Gather the actual sprint dates, check-ins and retrospective actions. Use the instructor’s Daily Scrum template for the final entries.
 - **Johnathan** — Record the US-25 decision and confirm who requested CR-01 and CR-02 and how they affected the plan. US-08 already has your acceptance.
