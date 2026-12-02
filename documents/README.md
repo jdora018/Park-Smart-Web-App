@@ -27,3 +27,7 @@ The demonstration uses sample parking data saved in the browser. In a fresh brow
 [Live demo](https://jdora018.github.io/Park-Smart-Web-App/) · [Implementation](https://github.com/jdora018/Park-Smart-Web-App/pull/1) · [Successful release](https://github.com/jdora018/Park-Smart-Web-App/actions/runs/46809868707)
 
 After recording, play the video and check all three voices and the shared screen. Submit through Canvas and save the confirmation. The recording and submission receipt are team actions.
+
+### Recording evidence
+
+[Current Asana sprint timeline](evidence/asana-approved-sprint-timeline.jpg) · [Slide 13 replacement image](evidence/slide-13-recording.png). If slide 13 is already recorded, place this image over that slide and keep the audio.
