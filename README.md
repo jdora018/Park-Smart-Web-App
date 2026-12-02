@@ -1,23 +1,25 @@
 (Charter) 
 Park Smart - Car Parking Reservation System 
 ---------------------------------------------
-Johnathan D, Anthony F, Aaliyah M
+Johnathan D, Anthony F, Aaliyah McMinns
 
 As current students consistently commuting to attend FIU, our team frequently endures the challenges posed by the current parking situation on campus. Much of the available parking is largely separated across campus and it costs a lot of student's time searching for available spots. 
 
 With this project, we intend to solve the issue of searching for parking by making a visual application for users, attendants and admin to manage the traffic an allocate parking appropriately. 
 
 Our business needs are as follows
-  ~ Growing campus population, higher parking space demand
-  ~ Inefficient use of space
-  ~ High traffic volume
-  ~ Poor driving experience
+  - Growing campus population, higher parking space demand
+  - Inefficient use of space
+  - High traffic volume
+  - Poor driving experience
 
 Our objectives are as follows
-  ~ Monitor and accurately display parking occupancies
-  ~ Consistent availability updates
-  ~ Reduce parking lines and average wait to find a spot
-  ~ Create a prototype and application demo for an optimal car parking system 
+  - Monitor and accurately display parking occupancies
+  - Consistent availability updates
+  - Reduce parking lines and average wait to find a spot
+  - Create a prototype and application demo for an optimal car parking system
+
+The scope of this project is 
 
 
 Product intent & audience
