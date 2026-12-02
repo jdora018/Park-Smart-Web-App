@@ -1,3 +1,4 @@
+// Plugins
 export default {
   plugins: {
     tailwindcss: {},
