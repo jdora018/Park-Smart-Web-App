@@ -2,15 +2,9 @@ import { useState } from 'react';
 import { ParkingCircle, Zap, Accessibility } from 'lucide-react';
 import { useParking } from '@/context/ParkingContext';
 import type { Spot, SpotType } from '@/types';
+import { filterParkingSpots, PARKING_FILTERS, spotTypeLabel } from '@/lib/parkingFilters';
 import { STATUS_STYLES } from './spotStyles';
 import BookingModal from './BookingModal';
-
-const FILTERS: { label: string; value: SpotType | 'All' }[] = [
-  { label: 'All', value: 'All' },
-  { label: 'Standard', value: 'Standard' },
-  { label: 'EV', value: 'EV' },
-  { label: 'Handicap', value: 'Handicap' },
-];
 
 function TypeIcon({ type }: { type: SpotType }) {
   if (type === 'EV') return <Zap className="h-3 w-3" />;
@@ -22,12 +16,13 @@ export default function ParkingGrid() {
   const { data } = useParking();
   const [lotId, setLotId] = useState(data.lots[0]?.id ?? '');
   const [filter, setFilter] = useState<SpotType | 'All'>('All');
+  const [availableOnly, setAvailableOnly] = useState(false);
   const [selected, setSelected] = useState<Spot | null>(null);
 
   const lot = data.lots.find((l) => l.id === lotId) ?? data.lots[0];
   if (!lot) return null;
 
-  const spots = filter === 'All' ? lot.spots : lot.spots.filter((s) => s.type === filter);
+  const spots = filterParkingSpots(lot.spots, filter, availableOnly);
   const available = lot.spots.filter((s) => s.status === 'Available').length;
   const total = lot.spots.length;
 
@@ -36,6 +31,7 @@ export default function ParkingGrid() {
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <div className="flex flex-wrap items-center gap-3">
           <select
+            aria-label="Parking lot"
             value={lotId}
             onChange={(e) => setLotId(e.target.value)}
             className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-900 focus:border-emerald-500 focus:outline-none"
@@ -56,10 +52,12 @@ export default function ParkingGrid() {
         </div>
       </div>
 
-      <div className="mb-4 flex flex-wrap gap-2">
-        {FILTERS.map((f) => (
+      <div className="mb-3 flex flex-wrap gap-2" role="group" aria-label="Parking type">
+        {PARKING_FILTERS.map((f) => (
           <button
             key={f.value}
+            type="button"
+            aria-pressed={filter === f.value}
             onClick={() => setFilter(f.value)}
             className={`rounded-full px-3 py-1 text-sm font-medium transition ${
               filter === f.value
@@ -71,6 +69,26 @@ export default function ParkingGrid() {
           </button>
         ))}
       </div>
+
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-sm">
+        <label className="flex cursor-pointer items-center gap-2 text-slate-700">
+          <input
+            type="checkbox"
+            checked={availableOnly}
+            onChange={(e) => setAvailableOnly(e.target.checked)}
+            className="h-4 w-4 accent-emerald-600"
+          />
+          Available only
+        </label>
+        <p role="status" className="text-slate-500">
+          {spots.length} {spots.length === 1 ? 'space' : 'spaces'} shown
+        </p>
+      </div>
+      {filter === 'Handicap' && (
+        <p className="mb-3 text-sm text-slate-600">
+          Accessible spaces may require a permit. This demo does not check permit eligibility.
+        </p>
+      )}
 
       <div className="grid grid-cols-4 gap-2 sm:grid-cols-6 md:grid-cols-8">
         {spots.map((spot) => {
@@ -84,7 +102,8 @@ export default function ParkingGrid() {
               className={`relative flex aspect-square flex-col items-center justify-center rounded-xl text-xs font-bold text-white ring-2 ${s.bg} ${s.ring} ${
                 clickable ? 'cursor-pointer' : 'cursor-not-allowed'
               } transition`}
-              title={`${spot.label} · ${spot.type} · ${spot.status}`}
+              aria-label={`${spot.label} · ${spotTypeLabel(spot.type)} · ${spot.status}`}
+              title={`${spot.label} · ${spotTypeLabel(spot.type)} · ${spot.status}`}
             >
               <span>{spot.label}</span>
               <span className="mt-0.5 flex items-center gap-0.5 text-[10px] font-normal opacity-90">
@@ -94,9 +113,16 @@ export default function ParkingGrid() {
           );
         })}
         {spots.length === 0 && (
-          <p className="col-span-full text-sm text-slate-400">
-            No spots match this filter.
-          </p>
+          <div className="col-span-full rounded-lg bg-slate-50 p-4 text-sm text-slate-600">
+            <p>No spaces match these filters in {lot.name}.</p>
+            <button
+              type="button"
+              onClick={() => { setFilter('All'); setAvailableOnly(false); }}
+              className="mt-2 font-semibold text-emerald-700 underline"
+            >
+              Clear filters
+            </button>
+          </div>
         )}
       </div>
 
@@ -111,7 +137,7 @@ export default function ParkingGrid() {
           <Zap className="h-3 w-3 text-emerald-600" /> EV
         </span>
         <span className="flex items-center gap-1.5">
-          <Accessibility className="h-3 w-3 text-sky-600" /> Handicap
+          <Accessibility className="h-3 w-3 text-sky-600" /> Accessible
         </span>
       </div>
 

@@ -1,11 +1,11 @@
-(Charter) 
-Park Smart - Car Parking Reservation System 
+(Charter)
+Park Smart - Car Parking Reservation System
 ---------------------------------------------
 Johnathan D, Anthony F, Aaliyah McMinns
 
-As current students consistently commuting to attend FIU, our team frequently endures the challenges posed by the current parking situation on campus. Much of the available parking is largely separated across campus and it costs a lot of student's time searching for available spots. 
+As current students consistently commuting to attend FIU, our team frequently endures the challenges posed by the current parking situation on campus. Much of the available parking is largely separated across campus and it costs a lot of student's time searching for available spots.
 
-With this project, we intend to solve the issue of searching for parking by making a visual application for users, attendants and admin to manage the traffic an allocate parking appropriately. 
+With this project, we intend to solve the issue of searching for parking by making a visual application for users, attendants and admin to manage the traffic an allocate parking appropriately.
 
 Our business needs are as follows
   - Growing campus population, higher parking space demand
@@ -19,7 +19,7 @@ Our objectives are as follows
   - Reduce parking lines and average wait to find a spot
   - Create a prototype and application demo for an optimal car parking system
 
-The scope of this project is 
+The scope of this project is
 
 
 Product intent & audience
@@ -52,3 +52,9 @@ Open questions & assumptions
 - Role model unclear: assumes at least driver role; admin/operator roles not yet confirmed.
 - Multi-user account support vs. single active session not fully specified.
 - No backend; all persistence is localStorage-only (assumed intentional for prototype).1
+
+## Current prototype and development guide
+
+The charter above describes the intended project. The current app is a browser-local demonstration, with sample accounts and no shared parking data, university authentication, or real payments.
+
+See [setup, tests, and deployment](docs/setup-and-demo.md) and [US-08 parking-filter evidence](docs/US-08-parking-filters.md) for the verified implementation scope and demonstration steps.
