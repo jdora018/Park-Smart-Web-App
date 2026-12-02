@@ -1,0 +1,85 @@
+PARK SMART | SUBMISSION READINESS | DECEMBER 2, 2026
+Estimated 138/200 (69%). Not ready for final submission.
+Source: official Canvas assignment 3982051, requirements pp. 1–7 and rubric pp. 7–8. Evidence-based estimate before any late penalty or individual adjustment. A planned event receives planning credit only. Missing evidence may exist elsewhere.
+
+RUBRIC RECHECK AFTER DOCUMENT CORRECTIONS
+Project Charter & Project Definition | Complete | 12/12
+Report §§2–8 and README commits 8c6a6cc / d367726 cover the parking problem, users, purpose, business need, objectives, scope, deliverables, constraints, and success criteria. All required elements are present.
+
+Product Vision, Goal & Scope | Complete | 10/10
+Report §§5–10 ties the commuter problem to a testable lot-and-type filter. The report identifies users, value, and browser-local limits. Actual reductions in search time are not claimed.
+
+Scrum Framework, Roles & Events | Partial | 7/12
+Report §§2, 11–12, 22–24 and workbook ‘Group record’ establish three roles, a proposed Definition of Done and team participation. Five points held for missing sprint boundaries, daily updates, and evidence that the planned events took place per sprint.
+
+Product Backlog & User Stories | Complete | 25/25
+Report §§13–15 and all 25 US-01 through US-25 Asana items exceed the minimum of 20. IDs, user value, priorities, estimates, criteria, candidate sprint and status are traceable. Shipping all 25 stories is not required.
+
+Backlog Prioritization & Estimation | Partial | 10/12
+Report §§14–16 explains MoSCoW, dependencies and Fibonacci sizing, with examples for 1, 2, 3 and 5 points. Two points held because the final ordering and estimates are still proposals.
+
+Sprint Planning & Sprint Backlogs | Partial | 16/25
+Report §§17–18 and Asana SP1-PLAN through SP3-PLAN give three goals, candidate increments, tasks, owners, effort and dependencies. Nine points held because scope and capacity were not confirmed and the last two proposed timeboxes overlap.
+
+Microsoft Project / Asana Scrum Plan | Partial | 18/25
+Report §§18–20, 28 and Asana WORK tasks show assignments, due dates, effort, dependencies, milestones and screenshots. Seven points held because the December 1–2 board dates cover only the late planning window, sprint completion is unclear, and the US-08 parent status lags the acceptance task.
+
+Risk & Communication Management | Complete | 10/10
+Report §§21–22 has eight risks with probability, impact, score, owner, trigger, mitigation and contingency. The communication plan identifies participants, timing, channels and expected outcomes. The template execution gap is counted under Scrum events.
+
+Sprint Reviews & Retrospectives | Partial | 4/12
+Report §§23–24, Asana US08-ACCEPT and the three SP*-REVIEW tasks. Johnathan reviewed and accepted one increment. Eight points held because completed and unfinished work, feedback, resulting backlog changes and retrospective actions are unverified for each sprint.
+
+Change Management | Partial | 6/9
+Report §25, Asana CR-01 / CR-02 and PR 1 show both changes, rationale, affected stories, priority and working results. Three points held for missing requester, separate team decisions and actual sprint impact.
+
+DevOps & CI/CD – GitHub Actions & GitHub Pages | Partial | 9/10
+Report §31, commit 6ec14b0, PR 1, successful run 46809868707, live Pages demo and US08-ACCEPT establish the implemented story and delivery chain. One point held because actual sprint selection is unverified. The story screenshot shows a proposed sprint.
+
+Monitoring, Velocity & Burndown | Partial | 3/8
+Report §§26–27 and workbook ‘Group record’ give status and a dated acceptance for US-08. Five points held for missing committed baseline, dated remaining points, historical burndown, actual sprint velocity and resulting planning adjustment.
+
+Final Documentation Quality | Partial | 8/10
+Report cover and §§2–31, embedded evidence and workbook sources are present and readable. Two points held because sprint results, lessons by sprint and progress analysis are incomplete.
+
+Final Presentation & Demonstration | Missing | 0/20
+Team Completion Guide includes a timed three-speaker run of show and live demo steps. No playable team recording or evidence of a delivered presentation was located. All 20 points held until delivery can be assessed.
+
+ASSIGNMENT INSTRUCTIONS AND FILES
+• Three members and one IT product are confirmed. Several group meetings were reported. The November 3–December 1 activity period does not establish three sprint boundaries.
+• At least three sprints are required. Two weeks per sprint is recommended. Record actual timeboxes and disclose any departure. Never use the December 2 placeholders as three completed sprints.
+• Asana is permitted for the backlog, sprint backlogs and schedule. Twenty-five stories, 25 development tasks in the report, milestone conditions, task estimates, assignments and dependencies are present. Confirm actual sprint selection and status.
+• The report’s cover and sections 2–31 correspond to the required 31 headings. The group still needs the underlying review, retrospective and monitoring records for a complete initiation-to-final-sprint report.
+• Eight analyzed risks and a communication plan are present. Two shipped changes have separate Asana records. Their stakeholder requests, decisions and sprint impacts need confirmation.
+• Canvas specifically calls for its Daily Scrum Excel template. The reconstructed workbook contains a group record, evidence sources and an empty check-in tab. Obtain the template and enter actual updates before calling this requirement complete.
+• At least one sprint burndown chart is required. No chart or velocity figure is supported until agreed point values, baseline, dated work and sprint membership are verified.
+• DevOps evidence includes the story and its dependencies, repository, commit, workflow and deployed feature. The source screenshot labels Sprint 1 as proposed. Add a sprint-backlog view with the actual commitment if the group can document it.
+• For this online class, record the final presentation with all three members. About 15 minutes is recommended. Cover the idea, vision, roles, backlog, stories, sprint planning, Asana board, progress, risks, changes and lessons. Slides are optional under the supplied instructions. The guide provides a timed outline. No deck or recording was found in the supplied project materials.
+• Canvas lists media recording or file upload. The team confirmed December 2 at 11:59 p.m. Eastern for the report and presentation. GitHub publication does not submit anything to Canvas.
+
+GROUP QUESTIONS IN PRIORITY ORDER
+1. All three — When can everyone record the presentation today?
+2. Aaliyah — What were the actual start and finish dates of each sprint, even approximately?
+3. All three — Which story IDs and point estimates did you agree to take into each sprint?
+4. All three — What capacity did each member actually have when the work was selected?
+5. Aaliyah — Where is the Canvas Daily Scrum workbook your group located?
+6. All three — Which check-ins can you reconstruct with the date, participants, work finished, next work and blockers?
+7. Johnathan — At each sprint review, what was shown, what remained unfinished and what feedback changed the backlog?
+8. Aaliyah — For each retrospective, what worked, what was difficult and who owned the next improvement?
+9. All three — Which dated points-remaining or completion records can we use for a burndown?
+10. Johnathan — Who requested CR-01 and CR-02, what did the team decide, and how did each affect scope or timing?
+11. Johnathan — What is your separate acceptance decision for US-25?
+12. Johnathan — Which backlog order, estimates and reservation/hold scope did the team agree on?
+13. Aaliyah — Did the instructor give any guidance on shortened sprints or simulated history?
+If a past event cannot be reconstructed, disclose that limit. A current review or recording should carry its actual date.
+
+DOCUMENT AND EVIDENCE CHECKS
+Rechecked all 14 rows after revising the report and guide, opened the workbook’s three tabs, and reviewed the rendered Word pages. The GitHub commit history puts the import on November 30 Eastern and the charter, filters and merge on December 1. Asana US08-ACCEPT contains an explicit decision at 11:54 p.m. Eastern December 1. The parent story still uses older wording. US-25 setup is complete; US-25 story acceptance is unconfirmed. The December 2 live check reproduced the North EV count (3), Downtown EV count (2), accessible C5 and permit reminder, and all 12 Downtown spaces. The demo uses local sample data.
+
+DIRECT EVIDENCE
+Asana plan: https://app.asana.com/1/1217971966038608/project/1221081546671324
+US-08 decision: https://app.asana.com/1/1217971966038608/project/1221081546671324/task/1221081942433413
+Changes: Asana CR-01 (task 1221082203603772) and CR-02 (task 1221082325591857)
+Merged implementation: https://github.com/jdora018/Park-Smart-Web-App/pull/1
+Build and deployment: https://github.com/jdora018/Park-Smart-Web-App/actions/runs/46809868707
+Demo: https://jdora018.github.io/Park-Smart-Web-App/
