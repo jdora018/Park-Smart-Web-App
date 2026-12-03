@@ -1,0 +1,26 @@
+CIS4526 Park Smart | Recording package | December 2, 2026
+Working estimate: 173/200 before recording. Written and project evidence: 173/180 (96.1%). Full presentation credit would bring this estimate to 193/200. The instructor awards the grade.
+
+Canvas assignment 3982051, rubric pages 7–8
+
+Project Charter & Project Definition — 12/12. Sections 2–8 identify the commuter problem, stakeholders, objectives, constraints and success criteria.
+Product Vision, Goal & Scope — 10/10. Sections 5–10 define a measurable filter feature and explain the limits of browser-local sample data.
+Scrum Framework, Roles & Events — 10/12. Sections 11–12 and the five-tab workbook document the roles, planning calendar, and December review work, including Anthony’s final review. Aaliyah’s Sprint 3 entry is reconstructed from her December 1 charter edits. PLAN-04 and the acceptance records show the checklist and its use; a separate whole-team sign-off was not documented.
+Product Backlog & User Stories — 25/25. Sections 13–15 cover 25 stories with user value, point estimates, priority and acceptance criteria.
+Backlog Prioritization & Estimation — 12/12. Sections 14–16 explain MoSCoW, dependencies and Fibonacci estimates with project examples.
+Sprint Planning & Sprint Backlogs — 24/25. Sections 17–18 report three goals, 25 work items, estimates, predecessors and intended increments. Section 20 gives Johnathan’s estimated review availability. The other members’ available time is less well documented.
+Microsoft Project / Asana Scrum Plan — 24/25. Asana has three dated planning windows and linked work, owners and milestones. Section 28 includes a fresh Asana Timeline capture of the three planned windows. Sprint outcomes are documented in the report; the review tasks remain open on the board.
+Risk & Communication Management — 10/10. Sections 21–22 cover nine risks, triggers, owners, responses, contingencies, and the team communication plan.
+Sprint Reviews & Retrospectives — 10/12. Sections 23–24 and SP1-REVIEW through SP3-REVIEW identify results, feedback, improvements and owners. Some discussion details rely on retrospective team recollection.
+Change Management — 9/9. Section 25 explains both implemented filter changes, priority, affected story, sprint impact, reason, decision and outcome. Johnathan confirmed he requested both and that no further change arose at the December 1 confirmation.
+DevOps & CI/CD – GitHub Actions & GitHub Pages — 10/10. Section 31 links US-08, commit 6ec14b0, PR 1, successful Actions run 46809868707, and the deployed feature. The Product Owner accepted US-08 and US-25.
+Monitoring, Velocity & Burndown — 7/8. Sections 26–27 reconcile five accepted points and five deferred points. The charts show two December release-review snapshots. Dated progress observations across the November sprint windows are limited.
+Final Documentation Quality — 10/10. The report has the required cover and sections 2–31. The five-tab workbook and evidence are present. Slide 13 labels both point counts, and section 20 distinguishes estimated work from available hours.
+Final Presentation & Demonstration — 0/20 pending delivery. Fourteen slides, speaker notes, and a timed demo are ready. Credit depends on the actual delivery, including participation from all three speakers.
+
+Kickoff was November 3. The approved planning windows are November 4–13, November 14–23, and November 24–December 2. By story assignment, the three groups delivered 2, 0 and 3 points. By acceptance date, the planning windows recorded 0, 0 and 5 points.
+
+Remaining work
+1. Each speaker checks their own script while recording. The scripts describe the two changes and their acceptance without claiming a separate stakeholder approval.
+2. Record the three individual clips, combine them, show the Asana board and user story, run the live parking-filter demo, and show the successful release.
+3. Watch the recording, check that all three voices and the demo are clear, upload the report, workbook and recording through Canvas, and save the submission confirmation. The team-confirmed deadline is December 2 at 11:59 p.m. Eastern.
